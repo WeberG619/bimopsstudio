@@ -129,7 +129,7 @@ export default function About() {
             </h1>
 
             <p className="text-xl text-blue-100 mb-8">
-              BIM Ops Studio combines 15+ years of AEC experience with
+              BIM Ops Studio combines 30 years of drafting experience with
               deep Revit API expertise to build AI-powered automation that
               actually understands your workflow.
             </p>
@@ -166,7 +166,7 @@ export default function About() {
                 </div>
 
                 <p className="text-lg text-gray-600 dark:text-gray-300 mb-4">
-                  I&apos;ve spent 15+ years in AEC — drafting CDs,
+                  I&apos;ve spent 30 years drafting CDs,
                   coordinating models, and watching teams burn hours on
                   repetitive Revit tasks that should take minutes.
                 </p>

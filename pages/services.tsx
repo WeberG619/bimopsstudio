@@ -469,7 +469,7 @@ export default function ServicesConstructionDocs() {
                   <div>
                     <h3 className="font-semibold text-lg mb-2 text-gray-900 dark:text-white">Industry Expertise</h3>
                     <p className="text-gray-600 dark:text-gray-400">
-                      15+ years of experience in construction documentation and BIM workflows
+                      30 years of experience in construction documentation and BIM workflows
                     </p>
                   </div>
                 </div>
