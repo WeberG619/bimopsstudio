@@ -184,8 +184,8 @@ export default function PermitDrawingsLeeCounty() {
               What You Get
             </h2>
             <p className="text-slate-400">
-              Twenty years of drafting construction documents, now working
-              locally in Southwest Florida.
+              Years of drafting construction documents, now working locally
+              in Southwest Florida.
             </p>
           </motion.div>
           <div className="grid sm:grid-cols-2 gap-4">
