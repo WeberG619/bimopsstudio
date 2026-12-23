@@ -42,7 +42,7 @@ const steps = [
     icon: Ruler,
     title: "We Measure and Draw",
     description:
-      "We document what is there today and draw the work to the current Florida Building Code, ready for your engineer's review.",
+      "We document what is there today and draw the work to the current Florida Building Code, under the direction of a Florida-licensed engineer or architect.",
   },
   {
     step: "03",
@@ -63,7 +63,7 @@ const useCases = [
 const checklist = [
   "Floor plans, elevations, sections, and details",
   "Drawn to the current Florida Building Code",
-  "Coordinated with your structural engineer",
+  "Directed and sealed by a Florida-licensed engineer or architect, as Lee County requires",
   "Revisions after plan review comments",
   "Quote and delivery date by email before any work",
   "Local, here in Lee County",
